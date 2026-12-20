@@ -4,16 +4,16 @@
     "url": "https://data.depositar.io/",
     "icon": "https://icons.duckduckgo.com/ip3/data.depositar.io.ico",
     "slug": "depositar",
-    "status": "up",
+    "status": "down",
     "uptime": "99.86%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.34%",
+    "uptimeWeek": "99.91%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.51%",
-    "time": 3948,
+    "time": 3949,
     "timeDay": 2155,
-    "timeWeek": 2729,
-    "timeMonth": 2568,
+    "timeWeek": 2712,
+    "timeMonth": 2580,
     "timeYear": 3980,
     "dailyMinutesDown": {
       "2025-12-23": 19,
@@ -72,7 +72,8 @@
       "2026-09-07": 40,
       "2026-09-08": 17,
       "2026-09-09": 34,
-      "2026-09-12": 17
+      "2026-09-12": 17,
+      "2026-12-20": 9
     }
   },
   {
@@ -80,16 +81,16 @@
     "url": "https://demo.depositar.io/",
     "icon": "https://icons.duckduckgo.com/ip3/demo.depositar.io.ico",
     "slug": "depositar-demo",
-    "status": "up",
+    "status": "down",
     "uptime": "99.81%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.83%",
+    "uptimeWeek": "99.98%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.87%",
     "time": 1321,
     "timeDay": 1247,
-    "timeWeek": 1556,
-    "timeMonth": 1486,
+    "timeWeek": 1554,
+    "timeMonth": 1498,
     "timeYear": 1365,
     "dailyMinutesDown": {
       "2025-12-23": 16,
@@ -106,7 +107,8 @@
       "2026-05-17": 45,
       "2026-06-30": 212,
       "2026-08-05": 19,
-      "2026-08-17": 17
+      "2026-08-17": 17,
+      "2026-12-20": 2
     }
   },
   {
@@ -122,8 +124,8 @@
     "uptimeYear": "99.52%",
     "time": 838,
     "timeDay": 668,
-    "timeWeek": 816,
-    "timeMonth": 787,
+    "timeWeek": 806,
+    "timeMonth": 790,
     "timeYear": 833,
     "dailyMinutesDown": {
       "2026-03-12": 176,
@@ -153,8 +155,8 @@
     "uptimeYear": "100.00%",
     "time": 768,
     "timeDay": 479,
-    "timeWeek": 483,
-    "timeMonth": 492,
+    "timeWeek": 471,
+    "timeMonth": 498,
     "timeYear": 564,
     "dailyMinutesDown": {}
   }
